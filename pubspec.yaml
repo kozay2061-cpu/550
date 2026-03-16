@@ -1,0 +1,44 @@
+name: my_reader_app
+description: A new Flutter project for Burmese literature
+publish_to: 'none' # app store မထုတ်ချင်ရင်
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # အခြေခံ dependencies
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data.json
+    
+    dependencies:
+  shared_preferences: ^2.2.2
+
+dependencies:
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+flutter:
+  fonts:
+    - family: Pyidaungsu
+      fonts:
+        - asset: assets/fonts/Pyidaungsu.ttf
+dependencies:
+  webview_flutter: ^4.2.2
+
+flutter:
+  assets:
+    - assets/data.json

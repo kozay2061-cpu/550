@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "title": "ငါးရာ့ငါးဆယ်ဇာတ်တော််",
+    "content": "မာတိကာ...",
+    "link": "https://my.wikisource.org/wiki/%E1%80%95%E1%80%AF%E1%80%B6%E1%80%90%E1%80%B1%E1%80%AC%E1%80%BA%E1%80%85%E1%80%AF%E1%80%B6_%E1%80%84%E1%80%AB%E1%80%B8%E1%80%9B%E1%80%AC%E1%80%84%E1%80%AB%E1%80%B8%E1%80%86%E1%80%9A%E1%80%BA_%E1%80%87%E1%80%AC%E1%80%90%E1%80%BA%E1%80%9D%E1%80%90%E1%80%B9%E1%80%91%E1%80%AF"
+  },
+  {
+    "id": 2,
+    "title": "ဂေါ်တော် (၂)",
+    "content": "စာမူ...",
+    "link": "https://my.wikisource.org/wiki/..."
+  },
+  {
+    "id": 3,
+    "title": "ပုံပြင် A",
+    "content": "အကြောင်းအရာ...",
+    "category": "ပုံပြင်",
+    "link": "https://example.com/storyA"
+  },
+  {
+    "id": 4,
+    "title": "စာပေ B",
+    "content": "အကြောင်းအရာ...",
+    "category": "စာပေ",
+    "link": "https://example.com/storyB"
+  }
+]
